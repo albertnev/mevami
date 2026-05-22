@@ -1,5 +1,0 @@
-[ERROR PARSEO] /home/deck/.clonehero/Songs/Custom songs/2. Drumming Expert/Bury Tomorrow - Shadow, a Creator (metalli3212)/song.ini → invalid literal for int() with base 10: 'Unknown'
-[ERROR PARSEO] /home/deck/.clonehero/Songs/Custom songs/Easy Level/Linkin Park - Easier to Run (PhxPhishPhan)/song.ini → invalid literal for int() with base 10: 'Unknown'
-[ERROR PARSEO] /home/deck/.clonehero/Songs/Custom songs/Easy Level/My Chemical Romance - Famous Last Words (Harmonix)/song.ini → invalid literal for int() with base 10: 'Unknown'
-[ERROR PARSEO] /home/deck/.clonehero/Songs/Custom songs/Easy Level/Odeon - morphine (Caret)/song.ini → invalid literal for int() with base 10: 'Unknown'
-[ERROR PARSEO] /home/deck/.clonehero/Songs/Custom songs/1. Drumming/Electric Callboy - Elevator Operator (metalli3212)/song.ini → invalid literal for int() with base 10: 'Unknown'
